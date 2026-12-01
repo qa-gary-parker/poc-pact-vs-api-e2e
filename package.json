@@ -1,0 +1,23 @@
+{
+  "name": "poc-pact-vs-api-e2e",
+  "version": "1.0.0",
+  "description": "Pact contract tests and an API e2e suite against 10 breaking changes: which suite catches what",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test:consumer": "vitest run --config vitest.consumer.config.ts",
+    "test:e2e": "vitest run --config vitest.e2e.config.ts",
+    "verify:provider": "node --import tsx scripts/verify-provider.ts",
+    "measure": "node --import tsx scripts/measure-matrix.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "fastify": "5.12.8"
+  },
+  "devDependencies": {
+    "@pact-foundation/pact": "17.1.4",
+    "tsx": "4.23.15",
+    "vitest": "4.1.5"
+  }
+}
