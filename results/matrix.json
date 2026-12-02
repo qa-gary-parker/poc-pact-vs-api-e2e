@@ -1,0 +1,193 @@
+{
+  "summary": {
+    "runs": 2,
+    "breaking": 10,
+    "pactCaught": 8,
+    "e2eCaught": 8,
+    "both": 6,
+    "pactOnly": 2,
+    "e2eOnly": 2,
+    "neither": 0,
+    "controlFalseAlarms": 0
+  },
+  "rows": [
+    {
+      "id": "01",
+      "change": "rename-price-field",
+      "breaking": true,
+      "pact": {
+        "caught": true,
+        "failures": [
+          "a request for book 1 [has a matching body: $ -> Actual map is missing the following keys: price]",
+          "a request for books by Martin Fowler [has a matching body: $[*] -> Actual map is missing the following keys: price]"
+        ]
+      },
+      "e2e": {
+        "caught": true,
+        "failures": [
+          "books returns a book"
+        ]
+      }
+    },
+    {
+      "id": "02",
+      "change": "price-number-to-string",
+      "breaking": true,
+      "pact": {
+        "caught": true,
+        "failures": [
+          "a request for book 1 [has a matching body: $.price -> Expected '3999' (String) to be an integer]"
+        ]
+      },
+      "e2e": {
+        "caught": true,
+        "failures": [
+          "books returns a book"
+        ]
+      }
+    },
+    {
+      "id": "03",
+      "change": "remove-author-from-book",
+      "breaking": true,
+      "pact": {
+        "caught": true,
+        "failures": [
+          "a request for book 1 [has a matching body: $ -> Actual map is missing the following keys: author]"
+        ]
+      },
+      "e2e": {
+        "caught": true,
+        "failures": [
+          "books returns a book"
+        ]
+      }
+    },
+    {
+      "id": "04",
+      "change": "order-requires-shipping-method",
+      "breaking": true,
+      "pact": {
+        "caught": true,
+        "failures": [
+          "a request to order 2 copies of book 1 [has a matching body: $ -> Actual map is missing the following keys: bookId, id, quantity, status; has status code 201: expected 201 but was 400]"
+        ]
+      },
+      "e2e": {
+        "caught": true,
+        "failures": [
+          "orders creates an order",
+          "orders reads an order back"
+        ]
+      }
+    },
+    {
+      "id": "05",
+      "change": "create-order-201-to-200",
+      "breaking": true,
+      "pact": {
+        "caught": true,
+        "failures": [
+          "a request to order 2 copies of book 1 [has status code 201: expected 201 but was 200]"
+        ]
+      },
+      "e2e": {
+        "caught": true,
+        "failures": [
+          "orders creates an order"
+        ]
+      }
+    },
+    {
+      "id": "06",
+      "change": "missing-book-404-to-400",
+      "breaking": true,
+      "pact": {
+        "caught": true,
+        "failures": [
+          "a request for book 999 [has status code 404: expected 404 but was 400]"
+        ]
+      },
+      "e2e": {
+        "caught": true,
+        "failures": [
+          "books returns 404 for a missing book"
+        ]
+      }
+    },
+    {
+      "id": "07",
+      "change": "order-quantity-renamed-qty",
+      "breaking": true,
+      "pact": {
+        "caught": false,
+        "failures": []
+      },
+      "e2e": {
+        "caught": true,
+        "failures": [
+          "orders reads an order back"
+        ]
+      }
+    },
+    {
+      "id": "08",
+      "change": "created-at-iso-to-epoch",
+      "breaking": true,
+      "pact": {
+        "caught": true,
+        "failures": [
+          "a request for book 1 [has a matching body: $.createdAt -> Expected '1705311000000' to match '^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?Z$']"
+        ]
+      },
+      "e2e": {
+        "caught": false,
+        "failures": []
+      }
+    },
+    {
+      "id": "09",
+      "change": "error-body-error-to-message",
+      "breaking": true,
+      "pact": {
+        "caught": true,
+        "failures": [
+          "a request for book 999 [has a matching body: $ -> Actual map is missing the following keys: error]"
+        ]
+      },
+      "e2e": {
+        "caught": false,
+        "failures": []
+      }
+    },
+    {
+      "id": "10",
+      "change": "order-status-pending-to-created",
+      "breaking": true,
+      "pact": {
+        "caught": false,
+        "failures": []
+      },
+      "e2e": {
+        "caught": true,
+        "failures": [
+          "orders creates an order",
+          "orders reads an order back"
+        ]
+      }
+    },
+    {
+      "id": "11",
+      "change": "control-add-optional-isbn",
+      "breaking": false,
+      "pact": {
+        "caught": false,
+        "failures": []
+      },
+      "e2e": {
+        "caught": false,
+        "failures": []
+      }
+    }
+  ]
+}

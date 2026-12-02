@@ -10,6 +10,7 @@
     "test:e2e": "vitest run --config vitest.e2e.config.ts",
     "verify:provider": "node --import tsx scripts/verify-provider.ts",
     "measure": "node --import tsx scripts/measure-matrix.ts",
+    "measure:timing": "node --import tsx scripts/measure-timing.ts",
     "test": "vitest run"
   },
   "dependencies": {

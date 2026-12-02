@@ -1,0 +1,14 @@
+diff --git a/provider/server.ts b/provider/server.ts
+index 35c4ef2..4b1ad2c 100644
+--- a/provider/server.ts
++++ b/provider/server.ts
+@@ -16,7 +16,8 @@ export function buildServer() {
+   app.get('/books/:id', async (req, reply) => {
+     const book = books.find((b) => b.id === Number((req.params as { id: string }).id));
+     if (!book) return reply.code(404).send({ error: 'Book not found' });
+-    return book;
++    const { author: _a, ...rest } = book;
++    return rest;
+   });
+ 
+   app.post('/orders', async (req, reply) => {

@@ -1,0 +1,14 @@
+diff --git a/provider/server.ts b/provider/server.ts
+index 35c4ef2..abae19a 100644
+--- a/provider/server.ts
++++ b/provider/server.ts
+@@ -39,7 +39,8 @@ export function buildServer() {
+   app.get('/orders/:id', async (req, reply) => {
+     const order = orders.get(Number((req.params as { id: string }).id));
+     if (!order) return reply.code(404).send({ error: 'Order not found' });
+-    return order;
++    const { quantity, ...rest } = order;
++    return { ...rest, qty: quantity };
+   });
+ 
+   return app;

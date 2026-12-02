@@ -1,0 +1,13 @@
+diff --git a/provider/server.ts b/provider/server.ts
+index 35c4ef2..6b9a7a3 100644
+--- a/provider/server.ts
++++ b/provider/server.ts
+@@ -33,7 +33,7 @@ export function buildServer() {
+       createdAt: new Date().toISOString(),
+     };
+     orders.set(order.id, order);
+-    return reply.code(201).send(order);
++    return reply.code(200).send(order);
+   });
+ 
+   app.get('/orders/:id', async (req, reply) => {

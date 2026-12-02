@@ -1,0 +1,13 @@
+diff --git a/provider/server.ts b/provider/server.ts
+index 35c4ef2..48e3524 100644
+--- a/provider/server.ts
++++ b/provider/server.ts
+@@ -21,7 +21,7 @@ export function buildServer() {
+ 
+   app.post('/orders', async (req, reply) => {
+     const body = req.body as { bookId?: number; quantity?: number } | undefined;
+-    if (!body || typeof body.bookId !== 'number' || typeof body.quantity !== 'number' || body.quantity < 1) {
++    if (!body || typeof body.bookId !== 'number' || typeof body.quantity !== 'number' || !(body as { shippingMethod?: string }).shippingMethod || body.quantity < 1) {
+       return reply.code(400).send({ error: 'Invalid order' });
+     }
+     if (!books.some((b) => b.id === body.bookId)) return reply.code(404).send({ error: 'Book not found' });

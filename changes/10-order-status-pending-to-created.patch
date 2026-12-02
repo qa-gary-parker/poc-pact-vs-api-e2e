@@ -1,0 +1,13 @@
+diff --git a/provider/server.ts b/provider/server.ts
+index 35c4ef2..ccf322e 100644
+--- a/provider/server.ts
++++ b/provider/server.ts
+@@ -29,7 +29,7 @@ export function buildServer() {
+       id: nextOrderId++,
+       bookId: body.bookId,
+       quantity: body.quantity,
+-      status: 'pending',
++      status: 'created',
+       createdAt: new Date().toISOString(),
+     };
+     orders.set(order.id, order);
