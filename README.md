@@ -27,6 +27,22 @@ Pact contract tests and an API e2e suite, run against 10 breaking changes to one
 
 Limits: one provider, one consumer, 10 changes chosen by the author. The e2e suite asserts what a typical black-box suite asserts: status codes, key fields and one error path per endpoint. A stricter e2e suite or a looser contract changes the counts.
 
+## Runtime
+
+Measured on a GitHub Actions `ubuntu-latest` runner (Linux, image 20261122.9.1, Node 24.14.1) in [run 46902747896](https://github.com/qa-gary-parker/poc-pact-vs-api-e2e/actions/runs/46902747896) at `f357f04`. Each figure is wall time for the whole `npm run` command, so it includes about one second of process start-up. One warm-up run, then 7 timed runs per suite on the clean provider.
+
+| Suite | Median | Min to max |
+|---|---|---|
+| Pact: write the contract (consumer tests) | 1091 ms | 1084 to 1131 ms |
+| Pact: verify the provider | 1002 ms | 968 to 1015 ms |
+| Pact: both steps | 2093 ms | sum of the two medians |
+| API e2e | 995 ms | 945 to 1036 ms |
+
+- Both suites have 4 to 8 tests against an in-memory provider. Process start-up dominates, so the suites run in about the same time.
+- Pact needs two commands: the consumer tests write the contract, then the provider replays it. Together they take about twice the e2e time.
+- Medians for the same suites against each of the 11 changed providers: consumer 1096 to 1193 ms, verify 986 to 1291 ms, e2e 946 to 1022 ms. All samples are in [`results/timing.json`](results/timing.json).
+- This says nothing about a real service. With a database, network calls and hundreds of tests, e2e time grows with the suite. Contract verification replays only the recorded interactions.
+
 ## How it is set up
 
 - `provider/`: a Fastify bookshop API (`GET /books`, `GET /books/:id`, `POST /orders`, `GET /orders/:id`), in memory.
@@ -44,6 +60,7 @@ npm run test:consumer   # rewrites pacts/
 npm run test:e2e
 npm run verify:provider
 npm run measure         # rewrites results/matrix.json and matrix.md; runs the matrix twice and fails if they differ
+npm run measure:timing  # CI only: refuses to run elsewhere
 npm test                # re-runs the matrix and checks it equals results/matrix.json
 ```
 

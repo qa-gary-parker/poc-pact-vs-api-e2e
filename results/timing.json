@@ -1,0 +1,540 @@
+{
+  "runs": 7,
+  "warmup": 1,
+  "sha": "f357f0405f6509e3f1913e6cc48d4a3b4cbd24e3",
+  "runId": "46902747896",
+  "runner": "GitHub Actions 1000004324",
+  "runnerOs": "Linux",
+  "runnerImage": "20261122.9.1",
+  "node": "v24.14.1",
+  "results": {
+    "10": {
+      "pactConsumer": {
+        "samplesMs": [
+          1127,
+          1097,
+          1106,
+          1103,
+          1087,
+          1096,
+          1134
+        ],
+        "medianMs": 1103,
+        "minMs": 1087,
+        "maxMs": 1134
+      },
+      "pactVerify": {
+        "samplesMs": [
+          996,
+          992,
+          959,
+          984,
+          989,
+          1009,
+          989
+        ],
+        "medianMs": 989,
+        "minMs": 959,
+        "maxMs": 1009
+      },
+      "e2e": {
+        "samplesMs": [
+          980,
+          939,
+          985,
+          944,
+          937,
+          947,
+          970
+        ],
+        "medianMs": 947,
+        "minMs": 937,
+        "maxMs": 985
+      }
+    },
+    "11": {
+      "pactConsumer": {
+        "samplesMs": [
+          1133,
+          1135,
+          1113,
+          1417,
+          1309,
+          1090,
+          1108
+        ],
+        "medianMs": 1133,
+        "minMs": 1090,
+        "maxMs": 1417
+      },
+      "pactVerify": {
+        "samplesMs": [
+          1017,
+          1005,
+          999,
+          1000,
+          1000,
+          977,
+          1000
+        ],
+        "medianMs": 1000,
+        "minMs": 977,
+        "maxMs": 1017
+      },
+      "e2e": {
+        "samplesMs": [
+          950,
+          936,
+          939,
+          957,
+          951,
+          962,
+          944
+        ],
+        "medianMs": 950,
+        "minMs": 936,
+        "maxMs": 962
+      }
+    },
+    "baseline": {
+      "pactConsumer": {
+        "samplesMs": [
+          1084,
+          1131,
+          1087,
+          1091,
+          1094,
+          1091,
+          1090
+        ],
+        "medianMs": 1091,
+        "minMs": 1084,
+        "maxMs": 1131
+      },
+      "pactVerify": {
+        "samplesMs": [
+          1008,
+          974,
+          1013,
+          1002,
+          968,
+          984,
+          1015
+        ],
+        "medianMs": 1002,
+        "minMs": 968,
+        "maxMs": 1015
+      },
+      "e2e": {
+        "samplesMs": [
+          988,
+          945,
+          1023,
+          1017,
+          995,
+          1036,
+          986
+        ],
+        "medianMs": 995,
+        "minMs": 945,
+        "maxMs": 1036
+      }
+    },
+    "01": {
+      "pactConsumer": {
+        "samplesMs": [
+          1454,
+          1183,
+          1154,
+          1118,
+          1193,
+          1414,
+          1482
+        ],
+        "medianMs": 1193,
+        "minMs": 1118,
+        "maxMs": 1482
+      },
+      "pactVerify": {
+        "samplesMs": [
+          1366,
+          1508,
+          1291,
+          1321,
+          1009,
+          1031,
+          1044
+        ],
+        "medianMs": 1291,
+        "minMs": 1009,
+        "maxMs": 1508
+      },
+      "e2e": {
+        "samplesMs": [
+          959,
+          995,
+          931,
+          943,
+          946,
+          954,
+          921
+        ],
+        "medianMs": 946,
+        "minMs": 921,
+        "maxMs": 995
+      }
+    },
+    "02": {
+      "pactConsumer": {
+        "samplesMs": [
+          1089,
+          1091,
+          1104,
+          1123,
+          1145,
+          1146,
+          1189
+        ],
+        "medianMs": 1123,
+        "minMs": 1089,
+        "maxMs": 1189
+      },
+      "pactVerify": {
+        "samplesMs": [
+          1009,
+          1044,
+          1047,
+          1027,
+          1018,
+          1031,
+          1009
+        ],
+        "medianMs": 1027,
+        "minMs": 1009,
+        "maxMs": 1047
+      },
+      "e2e": {
+        "samplesMs": [
+          935,
+          972,
+          1007,
+          996,
+          993,
+          982,
+          983
+        ],
+        "medianMs": 983,
+        "minMs": 935,
+        "maxMs": 1007
+      }
+    },
+    "03": {
+      "pactConsumer": {
+        "samplesMs": [
+          1153,
+          1154,
+          1148,
+          1106,
+          1120,
+          1125,
+          1138
+        ],
+        "medianMs": 1138,
+        "minMs": 1106,
+        "maxMs": 1154
+      },
+      "pactVerify": {
+        "samplesMs": [
+          1015,
+          982,
+          1005,
+          977,
+          1027,
+          992,
+          967
+        ],
+        "medianMs": 992,
+        "minMs": 967,
+        "maxMs": 1027
+      },
+      "e2e": {
+        "samplesMs": [
+          937,
+          964,
+          1021,
+          1022,
+          1469,
+          1069,
+          1024
+        ],
+        "medianMs": 1022,
+        "minMs": 937,
+        "maxMs": 1469
+      }
+    },
+    "04": {
+      "pactConsumer": {
+        "samplesMs": [
+          1181,
+          1207,
+          1234,
+          1173,
+          1248,
+          1164,
+          1185
+        ],
+        "medianMs": 1185,
+        "minMs": 1164,
+        "maxMs": 1248
+      },
+      "pactVerify": {
+        "samplesMs": [
+          993,
+          983,
+          1009,
+          972,
+          999,
+          969,
+          1053
+        ],
+        "medianMs": 993,
+        "minMs": 969,
+        "maxMs": 1053
+      },
+      "e2e": {
+        "samplesMs": [
+          1016,
+          999,
+          989,
+          965,
+          978,
+          981,
+          970
+        ],
+        "medianMs": 981,
+        "minMs": 965,
+        "maxMs": 1016
+      }
+    },
+    "05": {
+      "pactConsumer": {
+        "samplesMs": [
+          1133,
+          1106,
+          1085,
+          1109,
+          1122,
+          1107,
+          1115
+        ],
+        "medianMs": 1109,
+        "minMs": 1085,
+        "maxMs": 1133
+      },
+      "pactVerify": {
+        "samplesMs": [
+          973,
+          1035,
+          985,
+          1014,
+          1031,
+          1033,
+          1016
+        ],
+        "medianMs": 1016,
+        "minMs": 973,
+        "maxMs": 1035
+      },
+      "e2e": {
+        "samplesMs": [
+          990,
+          972,
+          1001,
+          988,
+          946,
+          942,
+          944
+        ],
+        "medianMs": 972,
+        "minMs": 942,
+        "maxMs": 1001
+      }
+    },
+    "06": {
+      "pactConsumer": {
+        "samplesMs": [
+          1105,
+          1127,
+          1091,
+          1082,
+          1065,
+          1096,
+          1113
+        ],
+        "medianMs": 1096,
+        "minMs": 1065,
+        "maxMs": 1127
+      },
+      "pactVerify": {
+        "samplesMs": [
+          1265,
+          1000,
+          1005,
+          1013,
+          960,
+          985,
+          991
+        ],
+        "medianMs": 1000,
+        "minMs": 960,
+        "maxMs": 1265
+      },
+      "e2e": {
+        "samplesMs": [
+          959,
+          949,
+          969,
+          947,
+          958,
+          946,
+          973
+        ],
+        "medianMs": 958,
+        "minMs": 946,
+        "maxMs": 973
+      }
+    },
+    "07": {
+      "pactConsumer": {
+        "samplesMs": [
+          1104,
+          1076,
+          1074,
+          1119,
+          1137,
+          1131,
+          1125
+        ],
+        "medianMs": 1119,
+        "minMs": 1074,
+        "maxMs": 1137
+      },
+      "pactVerify": {
+        "samplesMs": [
+          982,
+          968,
+          1031,
+          1007,
+          1002,
+          988,
+          999
+        ],
+        "medianMs": 999,
+        "minMs": 968,
+        "maxMs": 1031
+      },
+      "e2e": {
+        "samplesMs": [
+          976,
+          950,
+          981,
+          953,
+          986,
+          947,
+          951
+        ],
+        "medianMs": 953,
+        "minMs": 947,
+        "maxMs": 986
+      }
+    },
+    "08": {
+      "pactConsumer": {
+        "samplesMs": [
+          1105,
+          1106,
+          1127,
+          1193,
+          1147,
+          1130,
+          1148
+        ],
+        "medianMs": 1130,
+        "minMs": 1105,
+        "maxMs": 1193
+      },
+      "pactVerify": {
+        "samplesMs": [
+          1000,
+          1053,
+          1052,
+          1009,
+          1023,
+          1014,
+          1034
+        ],
+        "medianMs": 1023,
+        "minMs": 1000,
+        "maxMs": 1053
+      },
+      "e2e": {
+        "samplesMs": [
+          1281,
+          1004,
+          968,
+          986,
+          1009,
+          989,
+          965
+        ],
+        "medianMs": 989,
+        "minMs": 965,
+        "maxMs": 1281
+      }
+    },
+    "09": {
+      "pactConsumer": {
+        "samplesMs": [
+          1137,
+          1174,
+          1148,
+          1106,
+          1160,
+          1096,
+          1110
+        ],
+        "medianMs": 1137,
+        "minMs": 1096,
+        "maxMs": 1174
+      },
+      "pactVerify": {
+        "samplesMs": [
+          1002,
+          974,
+          982,
+          993,
+          986,
+          987,
+          986
+        ],
+        "medianMs": 986,
+        "minMs": 974,
+        "maxMs": 1002
+      },
+      "e2e": {
+        "samplesMs": [
+          927,
+          971,
+          958,
+          980,
+          953,
+          947,
+          952
+        ],
+        "medianMs": 953,
+        "minMs": 927,
+        "maxMs": 980
+      }
+    }
+  }
+}

@@ -15,7 +15,7 @@ jobs:
           node-version: 24.14.1
       - run: npm ci
       - run: npm run test:consumer
-      - run: git diff --exit-code pacts
+      - run: git add -N pacts && git diff --exit-code pacts
       - run: npm run test:e2e
       - run: npm run verify:provider
       - run: npm run measure
