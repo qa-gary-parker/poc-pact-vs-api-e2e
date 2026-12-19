@@ -65,3 +65,12 @@ npm test                # re-runs the matrix and checks it equals results/matrix
 ```
 
 Versions are pinned: Node 24.14.1, `@pact-foundation/pact` 17.1.4, `fastify` 5.12.8, `vitest` 4.1.5, `tsx` 4.23.15.
+
+<!-- links:start -->
+## Links
+
+- Write-up: [Pact vs API E2E: Each Caught 8 of 10 Breaking Changes](https://garyparker.dev/blog/pact-vs-api-e2e-breaking-changes)
+- Video: [youtu.be/ycZKxS9pwBU](https://youtu.be/ycZKxS9pwBU)
+- More experiments: [garyparker.dev/measured](https://garyparker.dev/measured)
+- Newsletter: [garyparker.dev/newsletter](https://garyparker.dev/newsletter)
+<!-- links:end -->
